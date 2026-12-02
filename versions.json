@@ -639,7 +639,7 @@
     }
   },
   "consul": {
-    "latest": "2.1.0",
+    "latest": "2.1.1",
     "versions": {
       "0.1.0": {
         "darwin_amd64": "sha256-fPhlu8Ov5LzC3ROhfsWQkqKAc1jlVlrayqx+0IREUwo=",
@@ -1884,6 +1884,12 @@
         "darwin_arm64": "sha256-I21qV5xfz7Bl9Ba9Oilq0ZmhEWwmZ0gb/9/cYKXmFGg=",
         "linux_amd64": "sha256-qcnN8e2TvSmpZxsC5UMxMfP3d7qxbAdvzvcSooIL/jM=",
         "linux_arm64": "sha256-6zS4FZLiXq2z+8VTr7IDYATc0xbZmhqOQKF3/eTg5Tc="
+      },
+      "2.1.1": {
+        "darwin_amd64": "sha256-NcxWBd+pfnlrYZWUSwvh97OVcam4n1FZs2IkpQ0zwl4=",
+        "darwin_arm64": "sha256-+KtLOO26u0/niUkeAHcREi1HpO88YPgc8dgvPOBxutI=",
+        "linux_amd64": "sha256-r32hZD1Xxyg8bIejjeWHop7oHS5tllluWv0yNOXVvmA=",
+        "linux_arm64": "sha256-nNcvRNG7qtCD+E8suZ+pbQC8U7/IqExFtbljp3ai71Y="
       }
     }
   },
@@ -38822,7 +38828,7 @@
     }
   },
   "terraform-provider-grafana": {
-    "latest": "4.55.0",
+    "latest": "4.56.0",
     "versions": {
       "0.1.0": {
         "darwin_amd64": "sha256-KJFqAKc/RDBpMK/IdASHrnLvQOMyhHnK0yaLj+ikkoo=",
@@ -40125,6 +40131,12 @@
         "darwin_arm64": "sha256-y7BlPiSz5FMycGdSiPaBbNLeVL9cTZ9G/NMPuxbOdY0=",
         "linux_amd64": "sha256-tnrp6O9pztsh7U6qsePZxwBK6MJFdsHRWqV20FoRqi0=",
         "linux_arm64": "sha256-CuVlw2fEeuj4c0stkKLlMBcA209lo7MRC+BNdG6lj1M="
+      },
+      "4.56.0": {
+        "darwin_amd64": "sha256-iLh+vMI9mQQH4mj8nsFmU8/qCTSBWGerfHlF4D9/kIE=",
+        "darwin_arm64": "sha256-YDsHJ5b7AC0j6Yj/wsdivpaGTzhQdVUzWAYrq3kaQYE=",
+        "linux_amd64": "sha256-y2jPgh4k9YEjcWyHqUPYDo5F/MifdQ9brNjWwmLd0X8=",
+        "linux_arm64": "sha256-qkpcE90H6MDv1hJhQZ2MCUxl9ftViyFUQ5H4LJ+30SE="
       },
       "4.6.0": {
         "darwin_amd64": "sha256-XD2XSAmPwVc3z2Vj8HD/rqy+eFXstGn9yxITauVJz0Q=",
@@ -67960,7 +67972,7 @@
     }
   },
   "terraform-provider-vultr": {
-    "latest": "2.33.2",
+    "latest": "2.34.0",
     "versions": {
       "1.0.5": {
         "darwin_amd64": "sha256-Gcz4BsQQe8JcDUkurhZNxt+yaQ0AaHJPBfas077vhkc=",
@@ -68361,6 +68373,12 @@
         "darwin_arm64": "sha256-TBsmeu2e/APKTrNOlaO32kgQxPKCg3AQLFP7TnrLrH0=",
         "linux_amd64": "sha256-U3EPLcSrsnt6aaj65FtttlA2zbTRiLa3GFbvx19FvvQ=",
         "linux_arm64": "sha256-ToygpPk0ocLuCe5MV816Zl5ugY5Z03eHWKZ6M7oHhlc="
+      },
+      "2.34.0": {
+        "darwin_amd64": "sha256-DSkW8oz7954YcAw11fl7Li/Z2g/wso963k6FHQt4wxU=",
+        "darwin_arm64": "sha256-ZM/FgZl4isPGpfrkWruK+Vrjg5hVG2bgnarbIRupTRk=",
+        "linux_amd64": "sha256-5cnm3NChq89NxTE3eRCw98eoGSjNbckmSui+q88yI9c=",
+        "linux_arm64": "sha256-N7UHhvb0hPNWTc5aBDRWJyQVOn835En5dxkETTGy+YM="
       },
       "2.4.0": {
         "darwin_amd64": "sha256-bOXjrUiT40JgXE1J+QhkQkLyLhXnp8SHcjnt63AX0Wk=",
