@@ -1969,7 +1969,7 @@
     }
   },
   "consul-cni": {
-    "latest": "2.1.0",
+    "latest": "2.1.1",
     "versions": {
       "0.48.0": {
         "darwin_amd64": "sha256-SOC2IbaUQRqCeAPlf9a2ToF0MtzufcDW+YtMrLNhqtA=",
@@ -2553,6 +2553,10 @@
         "linux_amd64": "sha256-KT+0yyGlq9KK99eslQK/ShvlUFd/ndygkOZjP7znI4M=",
         "linux_arm64": "sha256-M15kUFCvZu15pDltmiEjtcsI5bOYFZCMzCZUvscca70="
       },
+      "1.8.19": {
+        "linux_amd64": "sha256-lOEDWs8uXnr7Q43ftO/2PH+dLdm7ayxe3Q3HRJEVdXI=",
+        "linux_arm64": "sha256-bU4wM8Zj8cAHQ8S2kKM8yRSv7sE3PB/TsYDdWrOUe34="
+      },
       "1.8.3": {
         "linux_amd64": "sha256-NsKD0jAmIcF+dkuMCUGNWkJhTR8bwW6QAQ+prFHR5v8=",
         "linux_arm64": "sha256-4oUaHDTkhX50wid7VvmjGNsuSFqQ4RgMuMzhI4c5bSk="
@@ -2640,11 +2644,15 @@
       "2.1.0": {
         "linux_amd64": "sha256-beVlceQgmSlYgIw6EAOSdz19qjAD782G3DX67VJhIT4=",
         "linux_arm64": "sha256-bVM47pE1/wf/X5yt7hKp/K1jnq+nR2p6BJOB2g4xCx4="
+      },
+      "2.1.1": {
+        "linux_amd64": "sha256-kmWY4rJFH1PDNFmntu0jwYXhCGZ5eGQji5UU2Jb+4io=",
+        "linux_arm64": "sha256-Hf1eKvBBKT6gD1SqXrWWRX2iit9Jz4vcZQJbQ6+F8yA="
       }
     }
   },
   "consul-dataplane": {
-    "latest": "2.1.0",
+    "latest": "2.1.1",
     "versions": {
       "1.0.0": {
         "darwin_amd64": "sha256-9ws/UKsFQa05vrAheSEkcTltEGGJt0W1Mhn+wycoyNA=",
@@ -3335,6 +3343,12 @@
         "darwin_arm64": "sha256-31OUV/vSpsyJdJrl7riZEZCy3Duq/h1HmTwL2EZeetU=",
         "linux_amd64": "sha256-5zhhEEhnudw/Ibl9muqkCptR8dMtrLE04ht/4XNyTeI=",
         "linux_arm64": "sha256-AdNs0cY17kjQNA+Sb1egaso9/Bzd8K7V7ZmoL7Ccyjc="
+      },
+      "2.1.1": {
+        "darwin_amd64": "sha256-ZV+iVVkIzmwuM27N/C2M4H5ehgOhMwsU0J/PD8cEBio=",
+        "darwin_arm64": "sha256-eJ+XvgkSzcQJzPYfjcC2xh1i0RHXxLkDQJEul/214vw=",
+        "linux_amd64": "sha256-igi/JJnKwzZYD8nmNbNnUQHBCbj99EuRjx/94yaojs8=",
+        "linux_arm64": "sha256-NhR8ObN/kWsAlRwWboBRXPRVlky8Izr6UK0Vm7/BtlQ="
       }
     }
   },
@@ -3577,7 +3591,7 @@
     }
   },
   "consul-k8s": {
-    "latest": "2.1.0",
+    "latest": "2.1.1",
     "versions": {
       "0.1.0": {
         "darwin_amd64": "sha256-D6y7kSyfXbNHALuYcXWq+ad31G5RLWZkvizo2iJR73Y=",
@@ -4513,6 +4527,12 @@
         "linux_amd64": "sha256-Edb5sSLmS47V4IgRb0gsSFm6J+uRDOsfDOs4CyPu63s=",
         "linux_arm64": "sha256-Yikp+1dcoUTrtkM+BZJHU26oUuoljapNvAft/mRpf+A="
       },
+      "1.8.19": {
+        "darwin_amd64": "sha256-u9PM75/qf7qrHSry3CZJFQpEYGsTrSoUSirsTn26N5U=",
+        "darwin_arm64": "sha256-UVy9pW7xkElujYdTiceigrU5JOswjVDlVN5AqsfLrR8=",
+        "linux_amd64": "sha256-kKBMXatUzRhvUbRcNUkHKOatLXd/ZlzrTPy5T9XTgNY=",
+        "linux_arm64": "sha256-h5E+ehRTBdqDVrv6YNxGn/F9lKu15ZdvV1SQyxzhEEo="
+      },
       "1.8.3": {
         "darwin_amd64": "sha256-9e78yhrWHDd83Njrq2jFoyAlBD2rT40jgY72LFU31Xw=",
         "darwin_arm64": "sha256-70ARPE+wX0wxSUw8t96Qhdyso41YLy06xbgjlIOa+lw=",
@@ -4644,11 +4664,17 @@
         "darwin_arm64": "sha256-InOUM/dp5BxaNtU7aBofvitf2Uguftvy+xOTqs9u9Lw=",
         "linux_amd64": "sha256-XRp7hrUJp+kW3UcGVNGbE5pKj0d2M6h4xhiwLBwe1ZE=",
         "linux_arm64": "sha256-lSn7/aA0ZMXGBpr5VQVeKrK6efYnCc/gQAycXOAg8HY="
+      },
+      "2.1.1": {
+        "darwin_amd64": "sha256-OVsazla5nFUemDtY8ITTqBigKs22oyr/bfQBDmA4dz0=",
+        "darwin_arm64": "sha256-Duu63yZPcsYRSoZhrzxJAc04eT0iX9Gsd+FANPJzPEw=",
+        "linux_amd64": "sha256-VY6yFWd9P8nCCgkznf1hPDhyPdYqnetNlperxC7xIxU=",
+        "linux_arm64": "sha256-F0DqzGGPfr4hIebZr347Nh45VDrBiqFsbftJ5UHHKLU="
       }
     }
   },
   "consul-k8s-control-plane": {
-    "latest": "2.1.0",
+    "latest": "2.1.1",
     "versions": {
       "0.33.0": {
         "darwin_amd64": "sha256-Cr2jLYrNiue5ToXN5NfoVq7y+8Hil3DPOE8/Z1SQkb8=",
@@ -5429,6 +5455,12 @@
         "linux_amd64": "sha256-QsyuQoWgo6RhwCziCfZwidadZK3+Dm3v6z4QzJV55do=",
         "linux_arm64": "sha256-ruX+Qlkx6zubGP4mNyttMAs/YHz2wy+xmtOzBASe/mM="
       },
+      "1.8.19": {
+        "darwin_amd64": "sha256-URGMQXIJm6TgDR80ZxIVzyOfEtMPUT+i+m6XDqufQ5E=",
+        "darwin_arm64": "sha256-xhnep9bqYWTEN7oHTsrGJdANcsPDJKZ3ZlgUcfbTnTE=",
+        "linux_amd64": "sha256-A0Kags3/17P1bYxQG4x2VhALJGVKQ9e6kxb6IbGT+KU=",
+        "linux_arm64": "sha256-beC6Rf91eA9TggMZj3e2ut7cqSCknBxFmZDG3FRokGM="
+      },
       "1.8.3": {
         "darwin_amd64": "sha256-5DFnyPrR/nb+eanhvlwzwfT7XFZ/fkBLR94AA/hr8ZU=",
         "darwin_arm64": "sha256-R7KKLXRrgnYUF7jP3JmAZMimMqGp0LCiytg1cT3wT+w=",
@@ -5560,6 +5592,12 @@
         "darwin_arm64": "sha256-G3edh8P8yK+EZ/2cbuLQvRZ1Rj5yfRoVY3DFlvHN2NY=",
         "linux_amd64": "sha256-rLmscQUzMKnC13b0IVdAjTeHxwQWqsxlqTIyVtb22LY=",
         "linux_arm64": "sha256-yTYMrTeo9dj3K+vyg5Tq2H92vtHNT5Q1H5ls8Fa0uhg="
+      },
+      "2.1.1": {
+        "darwin_amd64": "sha256-AgXY9BJN2xWmOP9hcmnjEB5mvk3shHJLQzCc/1lxQ5Q=",
+        "darwin_arm64": "sha256-QiPRxNlWUhGvwE1hR8FNiKPoG6ae1ZoucESpHXPVAqA=",
+        "linux_amd64": "sha256-Y3ED8tNx3V/Rb+kJSqqUn6Q5WZlQYB+4DIs7Oifbw6w=",
+        "linux_arm64": "sha256-/EUtBNWFA5hQqao9WC5GlrDCpoY7qNreAqXW7LY3yx4="
       }
     }
   },
@@ -11259,7 +11297,7 @@
     }
   },
   "terraform": {
-    "latest": "1.17.2",
+    "latest": "1.17.3",
     "versions": {
       "0.1.0": {
         "darwin_amd64": "sha256-MJrtDtYVhuJoL1i3d4H46YBXRaXt0a683fiDyfYkoLk=",
@@ -12324,6 +12362,12 @@
         "darwin_arm64": "sha256-2gx+8nipETR4YnWOdXOlkHNl5mSFwmN89cIXxeInmS4=",
         "linux_amd64": "sha256-5vFrLwsTfuVynKqMTnmjuuTuJhrNGYofz6hYSmKWYFs=",
         "linux_arm64": "sha256-hY4IwYGna2siPox2eo6YOSLuvi0GLblJot5mzgQMNow="
+      },
+      "1.17.3": {
+        "darwin_amd64": "sha256-9dxBX/k2iwhW88l8kBkb9HFfn5z8vW6cmSZRXNH58sQ=",
+        "darwin_arm64": "sha256-HsgYaU9JBaAW802vEx6m6KBY0cj7Ax7KO2OhnR8i0YQ=",
+        "linux_amd64": "sha256-wCDaPiuearFIQRkDS/5CM6orFmn8EOJFXt3tAgzNBRA=",
+        "linux_arm64": "sha256-93bHm/2KucLd7zaiosJ7i0T5zQq1b35s4eOeWISphds="
       },
       "1.2.0": {
         "darwin_amd64": "sha256-GxAro78MYP9svudPchv4EFeTwRB6HG0D3KuY1wefDHc=",
@@ -13998,7 +14042,7 @@
     }
   },
   "terraform-provider-akamai": {
-    "latest": "12.0.0",
+    "latest": "12.1.0",
     "versions": {
       "0.1.0": {
         "darwin_amd64": "sha256-J5C2cBjTA97RTrdiSxdWgBSzt1TIMe/XMSS4jAvFgsg=",
@@ -14253,6 +14297,12 @@
         "darwin_arm64": "sha256-B/qOqX4wAmh2aqKEQEo7ZxGyCiXG83oZjGx5C1Nj+tU=",
         "linux_amd64": "sha256-K3C1eTjTTm79+6oeYfbNJjdXf1QI0oQEt9Iv3NKPcjs=",
         "linux_arm64": "sha256-GsfVuXf5Cd5F9bHJ93Kdsa9WfnL2JjiIrDX4S2zFizQ="
+      },
+      "12.1.0": {
+        "darwin_amd64": "sha256-BnYupsIb60t4SCc6h5EkqxnbE5kkSCQSC4HDxS+rwy8=",
+        "darwin_arm64": "sha256-JPXWtj0wkox7F8+ilaOsOz621rynIdwPBJaR8D7GuB4=",
+        "linux_amd64": "sha256-z/uNZaJUcrsrD+UY1h1QEneA/mSP0zxwJaVh+verdXA=",
+        "linux_arm64": "sha256-usp7JJ8J4QR4j3wubnlLlfho53qpv6UDleBba3PH+5Y="
       },
       "2.0.0": {
         "darwin_amd64": "sha256-wfJ+w5Ir1nrrW6BYMhWtR7BXv565xlTubVapUihvVjQ=",
@@ -38828,7 +38878,7 @@
     }
   },
   "terraform-provider-grafana": {
-    "latest": "4.56.0",
+    "latest": "4.57.0",
     "versions": {
       "0.1.0": {
         "darwin_amd64": "sha256-KJFqAKc/RDBpMK/IdASHrnLvQOMyhHnK0yaLj+ikkoo=",
@@ -40138,6 +40188,12 @@
         "linux_amd64": "sha256-y2jPgh4k9YEjcWyHqUPYDo5F/MifdQ9brNjWwmLd0X8=",
         "linux_arm64": "sha256-qkpcE90H6MDv1hJhQZ2MCUxl9ftViyFUQ5H4LJ+30SE="
       },
+      "4.57.0": {
+        "darwin_amd64": "sha256-3trit3EJJJRFD/7ZotaG1qOA68Tvjbek6gaZSKfsito=",
+        "darwin_arm64": "sha256-cJkd93vWlhPHYY5zBooKRKj7y4vJpYCphU7v8i3ELQA=",
+        "linux_amd64": "sha256-twFKW8SOA+WdYghbpwDgu5ziGzyqYqOqMCHlyFQ8+1U=",
+        "linux_arm64": "sha256-NnM7Z9Uyr9F+HlFn1R7WAyCqY+xkd5Ib7ZMegrXn9vo="
+      },
       "4.6.0": {
         "darwin_amd64": "sha256-XD2XSAmPwVc3z2Vj8HD/rqy+eFXstGn9yxITauVJz0Q=",
         "darwin_arm64": "sha256-XH4PenySoF+VpyKshNrNqCp5F75bj2L1Hn/pJlZGSys=",
@@ -40427,7 +40483,7 @@
     }
   },
   "terraform-provider-hcloud": {
-    "latest": "1.70.2",
+    "latest": "1.71.0",
     "versions": {
       "1.10.0": {
         "darwin_amd64": "sha256-qbEOdhiFBFKz4B9wPLyvl9vPrHxqqPFI0kMQkZjOVG8=",
@@ -41009,6 +41065,12 @@
         "darwin_arm64": "sha256-s99kFbvg9wIflL/55kDELm1FtKRZ3tPSZ/EOIQSnd2A=",
         "linux_amd64": "sha256-crDSaq3MQizLF+eomr+S375S3Kb8gAJak018TgWIiM0=",
         "linux_arm64": "sha256-mfPwd4OY1zSOWrfatC3gyRgzmlJQ0UC2lZJy5Qvk43I="
+      },
+      "1.71.0": {
+        "darwin_amd64": "sha256-8du6TghMvByfp7NQdl3/117TucTIkgSPxjanwakzljc=",
+        "darwin_arm64": "sha256-wFlUut0qBR6gmW9vYS/J8Phqf0rnvNqe25pKpkIxqp4=",
+        "linux_amd64": "sha256-l8mLgp7OosSQTx/NVYs8NtwcybEppXlGfKoF3NvSLwA=",
+        "linux_arm64": "sha256-V8GXqNUH38SoSuYkfcHVZGijjeCKSl9hnu/nd/I3++k="
       },
       "1.8.0": {
         "darwin_amd64": "sha256-jkXP7c8+z9m8QT+KFyXDul6ZMot83aChi6uOntEdnko=",
@@ -47491,7 +47553,7 @@
     }
   },
   "terraform-provider-mso": {
-    "latest": "3.1.0",
+    "latest": "3.2.0",
     "versions": {
       "0.1.0": {
         "darwin_amd64": "sha256-vRraui02xic+CiLZtcyRRgV9QkiTZI+eG1LSkhAoD8k=",
@@ -47719,6 +47781,12 @@
         "darwin_arm64": "sha256-xlFSKx5mBu+0aTS9nTpOZJ0LSTDg1L/PyK/jq0y5iLY=",
         "linux_amd64": "sha256-dPzqD1lQHvVZPH8HtTTqdm6cTNSPpWVB5LWAUO5DiWg=",
         "linux_arm64": "sha256-WopTBAq3Lg+P5nq9pX+KG9p8xCX3NklAGz0jO6xtIeY="
+      },
+      "3.2.0": {
+        "darwin_amd64": "sha256-LITpfzwG8QmR5Y7aVu3B8115P4K6Yc2GsSO0XuScab8=",
+        "darwin_arm64": "sha256-2JgEUj1O1hxG4KMq66OSS3ra3KGdgo3fP3Zo3GUeTb8=",
+        "linux_amd64": "sha256-qmlxNaZbGvEDYaqFsQEIRtVos8axY5SMIjwoM4pdJAw=",
+        "linux_arm64": "sha256-7F7kE2T/bJBuAOdG0PKFsqPnXUtciqrijYSeVqImDfY="
       }
     }
   },
@@ -60354,7 +60422,7 @@
     }
   },
   "terraform-provider-tencentcloud": {
-    "latest": "1.83.46",
+    "latest": "1.83.47",
     "versions": {
       "1.10.0": {
         "darwin_amd64": "sha256-allc8NFvkCeILdCjzlo8lwgwcmAss6/DjeJGeOFtRi0=",
@@ -64055,6 +64123,12 @@
         "darwin_arm64": "sha256-SPku7k4roByO5buKaLib+ckK3oWPKPX7K9i0O7cGW04=",
         "linux_amd64": "sha256-WGrrQIwjoOmIMAsQnfMYMFpkjzw4Qx9STsL1/WLT5gA=",
         "linux_arm64": "sha256-sZ0UcRbYCL+WRV0nabjNm9XyNvG1zcZZv+kIu7BAsVY="
+      },
+      "1.83.47": {
+        "darwin_amd64": "sha256-XMQYbc5B1t+QnQHvMKMmsYnevsvCwl4XOH/uzQW+Cyw=",
+        "darwin_arm64": "sha256-0fdxzt/IYo1Bz4VVIApusSxijJzj/cTzl+lxWucbduA=",
+        "linux_amd64": "sha256-bXq/sD2psCAI3DlIDvJZ2br/gBZtCmWZEhSSD9jHX0Q=",
+        "linux_arm64": "sha256-iMMdmweVHtI/e9CvuvNzAy5njX+z02W/UCec9a3LFx4="
       },
       "1.83.5": {
         "darwin_amd64": "sha256-nwA6/a+WxYfdUR+zoAAIoP3sRNyqxWMvv5GJluksGyQ=",
