@@ -8598,8 +8598,12 @@
     }
   },
   "opa-wrapper": {
-    "latest": "1.9.0",
+    "latest": "1.10.1",
     "versions": {
+      "1.10.1": {
+        "linux_amd64": "sha256-NvDHMUMzOEXpaDKlhRt8dez/DG+P6aq6fJXuI8mBj0A=",
+        "linux_arm64": "sha256-gbvdVsIUuucHSrSbe3LxsUMZSBxkj3aejHqN8BC9dVM="
+      },
       "1.4.0": {
         "linux_amd64": "sha256-xzBzxFwlLibG9edH9EhzhdimouULxTnnkSHLZhswBT0=",
         "linux_arm64": "sha256-HY5trCeVBKz6SY+PwgJrA69Z/KB9twjEnHbMJNId0qc="
@@ -10797,7 +10801,7 @@
     }
   },
   "sentinel": {
-    "latest": "0.41.0",
+    "latest": "0.41.1",
     "versions": {
       "0.1.0": {
         "darwin_amd64": "sha256-c7lH1w0ydgg1QzYmowyNK8SjSmqwj00GEyv/OWAr/1Y=",
@@ -11180,6 +11184,12 @@
         "darwin_arm64": "sha256-HOlIX5atUVIM8Zp0zk7UpO3D/8mI/VN6JqS9k3Ziv2U=",
         "linux_amd64": "sha256-NXyoJMmsOrEVIKWtLCVHs0rrAd1OO58cfcMl0L6KmTU=",
         "linux_arm64": "sha256-5HNfz8w/LvFh/ysXIH2i+SNco4upJgm+Q+RRmfgH8bQ="
+      },
+      "0.41.1": {
+        "darwin_amd64": "sha256-1CbTtLe1mVBeqoviUW6PwBbbzdmkpRAIxLH79QpbaZs=",
+        "darwin_arm64": "sha256-UrxwWORg05q7s2tT8Cv1x1qEfcb4YSlMlitXyV+KR68=",
+        "linux_amd64": "sha256-yLTpSv9Lm89i0u3n+PIoKTN7Ke2cj1JwTp1C1DqQSCI=",
+        "linux_arm64": "sha256-otYJpZ4FGlfn4zXYEUoK3wNYR9WoSFPE2AGUB/dbWBA="
       },
       "0.5.0": {
         "darwin_amd64": "sha256-7pIcUjvnUe8fBmehF6SqISds4vMzLZn2P2aGLSqUJFA=",
@@ -17336,7 +17346,7 @@
     }
   },
   "terraform-provider-aws": {
-    "latest": "6.74.0",
+    "latest": "6.75.0",
     "versions": {
       "0.1.0": {
         "darwin_amd64": "sha256-jFjLGS11d7uUeeUZpmzCYzn3kDUvU06yd5g3lJSB/9o=",
@@ -20094,6 +20104,12 @@
         "linux_amd64": "sha256-Lt4ZRsfaAkmH+UkACwfCdPgbOH+ZSraU94hyHzON00U=",
         "linux_arm64": "sha256-A7AfcQNahDsefJtIe+NFqbE88r1I2Fm6DrM2kBWLatU="
       },
+      "6.75.0": {
+        "darwin_amd64": "sha256-EW2p5HWz6lMfO+zhVUrNjNDvOBjfZxATBr6Ahz2DXX4=",
+        "darwin_arm64": "sha256-KTtjOCLmNAqbJnjZlh9APNNgA1FjLJ/m850ZvIH8OKI=",
+        "linux_amd64": "sha256-a1lYLOvfcvvVm7XYV8LmyeFiHT5qrA69dOyGYW3oDGo=",
+        "linux_arm64": "sha256-koq9Ih/d674EtKD3rGVkm2fNVsSkpJ+UGqeRA2EvU6E="
+      },
       "6.8.0": {
         "darwin_amd64": "sha256-BQ66Dx1AtqJUIgZ0L7+Gl7E54EUSDlC1n6CQ6xurtG0=",
         "darwin_arm64": "sha256-kh0nYehHTrEs3gPlfboScCHt/4QjGDJBUoUUNRUZ9yE=",
@@ -20109,7 +20125,7 @@
     }
   },
   "terraform-provider-awscc": {
-    "latest": "1.111.0",
+    "latest": "1.112.0",
     "versions": {
       "0.1.0": {
         "darwin_amd64": "sha256-o5aKCnXoeVsfGL7veTvM9y3hR33Xr09Oc9LLcb0CImA=",
@@ -20672,6 +20688,12 @@
         "darwin_arm64": "sha256-W7LUuzmVD5e9IYNbGH3MIF1IPQcmB2jnicMX5uAREgs=",
         "linux_amd64": "sha256-GTAYJaYgwdQVwgZm8ED857i61pfIgRiCZq9dxA/Cj0s=",
         "linux_arm64": "sha256-kstTkXlnuTVkKm6wlyTzVKfhY2JfRqjp9VeyPocm3EU="
+      },
+      "1.112.0": {
+        "darwin_amd64": "sha256-gLifxNDulC2cr3q6Ei3MzwBSBEgse0ffupfwhSOulPo=",
+        "darwin_arm64": "sha256-pz55HOU6YTaaSMJjrL0x7wcy2+I+1lWKes/ZboQxMwc=",
+        "linux_amd64": "sha256-JZf27xoqp3LOhy06fvJV4fahdsrbnor7kF74hAoTgRM=",
+        "linux_arm64": "sha256-ltiihH2CZmA81l3fyLrR4rRXg/+XExzU9rtSPioGumg="
       },
       "1.12.0": {
         "darwin_amd64": "sha256-7nuzUEXusD8gvgUrDZ1HkHu8HVa5WoM05GfpwUH7QXs=",
@@ -22089,7 +22111,7 @@
     }
   },
   "terraform-provider-azurerm": {
-    "latest": "5.15.0",
+    "latest": "5.16.0",
     "versions": {
       "0.1.0": {
         "darwin_amd64": "sha256-YEVu0ijADYdCj1YuDWqYWCa7iTTJyj9HqH4GOFzBtYo=",
@@ -24322,6 +24344,12 @@
         "darwin_arm64": "sha256-XwF/7n2wLV5cegxitLhknT7K38dl/iv25GX/vqlYriw=",
         "linux_amd64": "sha256-3k16+h94J7ndqXwsTwNIbQjsTFdO3bdfYjvBDXH9KrI=",
         "linux_arm64": "sha256-0edakW1NykBoQ+wkCyKEnaDogZzm4OSjzyzhXKgMwGo="
+      },
+      "5.16.0": {
+        "darwin_amd64": "sha256-Z6j8VK5x3dtxmlSn5r6fUgfVawSspsRD99ooctYwFcc=",
+        "darwin_arm64": "sha256-b5Xs+KOR7q+w9F9TQOnIibrnNRk4qfwzFUsF9xUo54c=",
+        "linux_amd64": "sha256-Iin/mxQdaVALrlqQwEuhazplcWAcJ2VpFvCweB2yjio=",
+        "linux_arm64": "sha256-vil0W296Nq6/TJAS1ZHkQx5d/+Z6GU1hk/D1BaVAeDk="
       },
       "5.2.0": {
         "darwin_amd64": "sha256-w9s40zVbaHJr37mOJkhxlGaINY9mcqh++cKlj8nmvKM=",
@@ -31559,7 +31587,7 @@
     }
   },
   "terraform-provider-fastly": {
-    "latest": "10.4.0",
+    "latest": "10.5.0",
     "versions": {
       "0.1.0": {
         "darwin_amd64": "sha256-Y4YQujoLsLIsNJyjNpKLBfI2ej9+DRxlxP0WTPtc0QI=",
@@ -31924,6 +31952,12 @@
         "darwin_arm64": "sha256-GI+7cqern9P2UcFxP2Dbg4PvWr3JI+0wB0UWGNLwI1A=",
         "linux_amd64": "sha256-q4RVKxnSlYUrmVolIo9uU2gnSsNhdvH1D+7Usi7U6vs=",
         "linux_arm64": "sha256-00iZLdxgOQX3imrZvhuqf9skGiiwbVAduGJCkC2rcag="
+      },
+      "10.5.0": {
+        "darwin_amd64": "sha256-X0Qvf7vfQY4Fxe2SrYISjsR5S48alvkv1KG9R4hIYrg=",
+        "darwin_arm64": "sha256-1swJ3W+iDvrL6oD0tFQ3TAhAh4zkU2HUKc2dExxcQxQ=",
+        "linux_amd64": "sha256-k24U9GjOj3NPjj+vsHVHEmjV4HTFklYa7d7WPTzEznE=",
+        "linux_arm64": "sha256-8KiuRYN+HQje/MbQP0r14UbqJFNEiwt5oE2fsUg3OJs="
       },
       "2.0.0": {
         "darwin_amd64": "sha256-IsPzIMx57zQB0XolEOCzUJv5SU4y/mTtoauuBVZad8o=",
