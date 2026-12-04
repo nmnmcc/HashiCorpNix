@@ -60456,7 +60456,7 @@
     }
   },
   "terraform-provider-tencentcloud": {
-    "latest": "1.83.47",
+    "latest": "1.83.48",
     "versions": {
       "1.10.0": {
         "darwin_amd64": "sha256-allc8NFvkCeILdCjzlo8lwgwcmAss6/DjeJGeOFtRi0=",
@@ -64163,6 +64163,12 @@
         "darwin_arm64": "sha256-0fdxzt/IYo1Bz4VVIApusSxijJzj/cTzl+lxWucbduA=",
         "linux_amd64": "sha256-bXq/sD2psCAI3DlIDvJZ2br/gBZtCmWZEhSSD9jHX0Q=",
         "linux_arm64": "sha256-iMMdmweVHtI/e9CvuvNzAy5njX+z02W/UCec9a3LFx4="
+      },
+      "1.83.48": {
+        "darwin_amd64": "sha256-GpkQGYmSQC80ncP68LzNs9n9O4e/vArPxv4gSmPLv7U=",
+        "darwin_arm64": "sha256-i6ZuEOYCuuvdgFXO/qA2jEmoGNsRh+WrTvB607jxWCA=",
+        "linux_amd64": "sha256-7Io1q0g97km0C3WKIpZ2pILA034YtdSSSX2p7gZBauU=",
+        "linux_arm64": "sha256-M7rdm4Ud9KBMyEzEdey35H1afO8TE8yGCc/4fyXvgfU="
       },
       "1.83.5": {
         "darwin_amd64": "sha256-nwA6/a+WxYfdUR+zoAAIoP3sRNyqxWMvv5GJluksGyQ=",
@@ -72348,7 +72354,7 @@
     }
   },
   "vault-plugin-auth-cf": {
-    "latest": "0.24.1",
+    "latest": "0.24.2",
     "versions": {
       "0.17.0": {
         "darwin_amd64": "sha256-adEWCTMkPdyoHv/HU3phAO//XrEqRX41MSmlWKeEeY0=",
@@ -72451,6 +72457,12 @@
         "darwin_arm64": "sha256-UUfZGS0oqha7Uf1UAx1iC2En25S3G4EHF3CRlJf5To8=",
         "linux_amd64": "sha256-bL92kPgSel8V2Ur5XpB5Xf8h9o3WsngRAXaHOya/m/0=",
         "linux_arm64": "sha256-0UICd+rxQ+ynUKk91v+ZLjYcey8Li05KTQfU4JrEHDE="
+      },
+      "0.24.2": {
+        "darwin_amd64": "sha256-LtARu+1t0lNNEcxpguXjEYVa9hssuvKEsYA8U+KHNTk=",
+        "darwin_arm64": "sha256-S4k83vAcXUnbOrnL/sN+kdEdomKca7ectFMvHZNa05w=",
+        "linux_amd64": "sha256-NRahyh5WQJdBnwpBPTLX+cP+GHafm5RGeL8DPCuH4qQ=",
+        "linux_arm64": "sha256-BaH/S882VttvIga9soTDn8gkm2xS7Uz4IpzgFLTDfZU="
       }
     }
   },
