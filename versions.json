@@ -70320,7 +70320,7 @@
     }
   },
   "vault": {
-    "latest": "2.2.2",
+    "latest": "2.2.3",
     "versions": {
       "0.1.0": {
         "darwin_amd64": "sha256-Tc6DrC/Nj8SAnDmkBokYBMGF3E+x9nDw4PQ1yufopj8=",
@@ -71677,6 +71677,12 @@
         "darwin_arm64": "sha256-dYQ/8FWd+k1pv94HP5jKqiJnTCf9gERtCSrSBp1/Jfg=",
         "linux_amd64": "sha256-VwDt8TkRNgmWL+Nxr30qU96Oy3INVF3Dm0PeIEUV08Q=",
         "linux_arm64": "sha256-eGNMhnJgGtHKmyfyTnbFQiTRJSHFns6VerjSOXbdyhI="
+      },
+      "2.2.3": {
+        "darwin_amd64": "sha256-YyXeIgwRrLM5v0XTFOA7QM1Krz3Zp8vhiS5vxDnshdo=",
+        "darwin_arm64": "sha256-RFuuzhzhifQVvd/SZraWmBY+2KpxaKUw1tIL9Ov4//4=",
+        "linux_amd64": "sha256-IFEOVfhMIxt40hZTn6D8jgEWzh5n3daw9tV+tzD8MhY=",
+        "linux_arm64": "sha256-G7amjf1fsjcEjFIU79R0Vrkat3eDytz25/cUlbXtXu8="
       }
     }
   },
